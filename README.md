@@ -5,3 +5,4 @@ Builds of apps whose source is not public. [Releases](https://github.com/yangtau
 | App | For | Install |
 | --- | --- | --- |
 | Ele | Macs with Apple silicon, macOS 26 or later | `brew install --cask yangtau/tap/ele` |
+| OpenScreens | Macs, macOS 26 or later | `brew install --cask yangtau/tap/openscreens` |
